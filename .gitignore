@@ -40,5 +40,6 @@ yarn-error.*
 /ios
 /android
 
-# markdown files
-*.md
+#md files
+feature_roadmap.md
+plan.md
